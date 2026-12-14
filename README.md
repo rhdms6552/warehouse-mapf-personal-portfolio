@@ -1,4 +1,9 @@
-**My contribution (정고은):** Code review, company case analysis, results analysis, and recorded presentation.
+## My Contribution — Goeun Jeong
+
+- **Code review**
+- **Company case analysis**
+- **Results analysis**
+- **Recorded presentation and presentation delivery**
 
 **Presentation video:** [Watch the Group A4 presentation](https://youtu.be/FFJCKlpJLVY)
 
