@@ -1,3 +1,5 @@
+**My contribution (정고은):** Code review, company case analysis, results analysis, and recorded presentation.
+
 **Presentation video:** [Watch the Group A4 presentation](https://youtu.be/FFJCKlpJLVY)
 
 # Why Warehouse Robots Don't Plan Optimally
